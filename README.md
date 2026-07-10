@@ -1,224 +1,186 @@
-# Do G7 Climate Commitments Match Reality
-## From Global Pledges to Measurable Action (2015–2024)
-
-## A Climate Policy Analytics Project
+# 🌍 Do G7 Climate Commitments Match Reality?
 
 ## Executive Summary
 
-Climate change remains one of the most urgent global challenges, and the G7 nations continue to position themselves as leaders in climate governance. Through annual summits and international agreements, these countries have pledged ambitious emissions reduction targets for 2030.
-This project evaluates whether those commitments align with actual emissions trends.
+This Business Intelligence project evaluates whether G7 countries are making measurable progress toward achieving their 2030 climate commitments. By combining environmental datasets with interactive Business Intelligence dashboards, the analysis compares emissions trends, renewable energy adoption, and national climate performance to identify implementation gaps and support evidence-based policy discussions.
 
-Using emissions data from 2015 to 2024, this analysis compares each G7 country's progress against its 2030 climate targets to measure policy effectiveness, accountability, and implementation gaps.
+Using Power BI, Python, and Microsoft Excel, the project transforms complex climate data into actionable insights that enable policymakers, researchers, and sustainability stakeholders to benchmark country performance, monitor progress, and identify opportunities for improvement.
 
-The analysis combines : Google Sheets, Power BI, and Python to build a multi-layered policy intelligence framework.
+---
 
-## Core Finding
-Despite strong public commitments, no G7 country is currently on track to meet its 2030 target.
+# Business Problem
 
-## Why This Project Matters
+Despite ambitious climate commitments, progress toward reducing greenhouse gas emissions varies significantly across G7 countries. Decision-makers require reliable, accessible, and data-driven insights to evaluate whether countries are on track to achieve their climate goals.
 
-## Global climate commitments shape:
+Without interactive analytical tools, comparing emissions performance, renewable energy adoption, and implementation progress across multiple countries becomes challenging. This project addresses that challenge by transforming environmental data into Business Intelligence dashboards that support strategic evaluation and evidence-based decision-making.
 
-- International diplomacy
+---
 
-- Economic policy
+# Business Questions
 
-- Energy security
+This project was designed to answer the following questions:
 
-- Development financing
+- Which G7 countries are making the greatest progress toward their climate commitments?
+- Which countries remain furthest from achieving their 2030 targets?
+- How have greenhouse gas emissions changed over time?
+- What relationship exists between renewable energy adoption and emissions reduction?
+- Which countries demonstrate the strongest sustainability performance?
+- What strategic insights can policymakers use to strengthen future climate action?
 
-This project sits at the intersection of:
+---
 
-- Climate policy
+# Project Objectives
 
-- International relations
+- Evaluate climate commitment progress across G7 countries.
+- Compare greenhouse gas emissions trends.
+- Analyze renewable energy adoption across countries.
+- Benchmark national sustainability performance.
+- Develop interactive dashboards for comparative climate analysis.
+- Demonstrate how Business Intelligence supports environmental policy evaluation.
 
-- Economic governance
+---
 
-- Data analytics
+# Analytical Workflow
 
-## Problem Statement
+## Data Collection
 
-The G7 countries consistently make ambitious climate pledges, but measurable progress remains uncertain.
+Collected publicly available climate datasets covering greenhouse gas emissions, renewable energy adoption, energy consumption, and country-level sustainability indicators.
 
-## This project asks:
-Are G7 climate commitments backed by real progress?
+## Data Preparation
 
-## Objectives
-* Analyze G7 emissions trends (2015–2024)
-* Compare actual emissions against 2030 targets
-* Measure country-level implementation gaps
-* Identify leaders and laggards
-* Generate policy recommendations
+Cleaned, standardized, validated, and transformed datasets using Microsoft Excel and Python to ensure analytical consistency and reporting accuracy.
 
-## Tools & Workflow
+## Exploratory Data Analysis
 
-| Tool | Function |
-|---|---|
-| Google Sheets | Data cleaning, descriptive analysis |
-| Power BI | Interactive dashboarding |
-| Python | Regression, clustering, statistical testing |
+Performed exploratory analysis to identify trends, relationships, missing values, and performance patterns across G7 countries.
 
-## Methodology
+## Business Intelligence Development
 
-## Visual Outputs
+Developed interactive Power BI dashboards that transform climate data into intuitive visual reports for comparative analysis.
 
-### Google Sheets
-![Summary Table]
+## Insight Generation
 
-### Power BI Dashboard
-![Dashboard Overview]
+Analyzed emissions trends, renewable energy adoption, and country performance to generate evidence-based insights and strategic recommendations.
 
-### Python Analysis
-![Correlation Heatmap]
+---
 
-## Tier 1: Google Sheets
+# Dashboard Highlights
 
-Built the foundational dataset and performed:
+The Business Intelligence solution includes:
 
-* Data cleaning
+- Executive Climate Performance Dashboard
+- G7 Country Comparison Dashboard
+- Greenhouse Gas Emissions Analysis
+- Renewable Energy Adoption Dashboard
+- 2030 Climate Target Progress Dashboard
+- Geographic Climate Performance Map
+- Interactive Trend Analysis
 
-* Percentage change calculations
+---
 
-* Target gap calculations
+# Key Insights
 
-* Summary tables
+The analysis identified several important findings:
 
-## Tier 2: Power BI
+- Climate performance varies considerably across G7 countries despite shared sustainability commitments.
+- Several countries demonstrate strong progress toward emissions reduction, while others remain significantly behind target.
+- Renewable energy adoption continues to play an important role in supporting long-term emissions reduction.
+- Some countries continue to experience implementation gaps that may affect their ability to achieve 2030 climate commitments.
+- Interactive Business Intelligence dashboards improve the ability to benchmark national performance and support evidence-based environmental decision-making.
 
-Developed an interactive dashboard showing:
+---
 
-* Emissions trends
+# Strategic Recommendations
 
-* Target gaps
+Based on the analysis, the project recommends:
 
-* Country comparisons
+- Increase investment in renewable energy infrastructure to accelerate emissions reduction.
+- Strengthen monitoring frameworks through continuous Business Intelligence reporting.
+- Prioritize policy interventions for countries demonstrating slower progress toward climate commitments.
+- Improve international collaboration by sharing successful sustainability practices across G7 nations.
+- Continue using interactive dashboards to monitor climate performance and evaluate policy effectiveness.
 
-* Geographic distribution
+---
 
-Features:
+# Business Value
 
-- Slicers
+This project demonstrates how Business Intelligence can transform environmental data into actionable insights that support climate policy evaluation and strategic decision-making.
 
-- Drill-through
+Rather than relying on static reports, policymakers and sustainability stakeholders can use interactive dashboards to benchmark country performance, monitor long-term progress, identify implementation gaps, and make informed decisions based on real-world data.
 
-- Bookmarks
+---
 
-- Reset buttons
+# Tools & Technologies
 
-## Tier 3:Python Statistical Analysis
-Applied:
+- Power BI
+- Python
+- Microsoft Excel
 
-- Correlation analysis
+---
 
-- Linear regression
+# Skills Demonstrated
 
-- K-means clustering
+- Business Intelligence
+- Data Analysis
+- Dashboard Development
+- Data Visualization
+- Environmental Analytics
+- Sustainability Analytics
+- Exploratory Data Analysis
+- Data Cleaning
+- Statistical Analysis
+- Data Storytelling
+- Business Reporting
+- Strategic Decision Support
 
-- T-tests
+---
 
-to identify patterns and quantify performance.
+# Repository Structure
 
-##  Key Findings
-
-## 🇬🇧 United Kingdom
-Best performer: −26.1% emissions reduction
-
-## 🇨🇦 Canada
-Only country with rising emissions: +6.5%
-
-## 🇺🇸 United States
-Largest target gap: 1,780 MtCO₂
-
-## 🇫🇷 France
-Closest to target: 120 MtCO₂ gap
-
-## Overall
-No G7 country is currently on track
-
-## Policy Insights
-
-## The data suggests:
-
-* Commitments are stronger than implementation
-
-* Emissions reduction remains uneven
-
-* Some countries are structurally lagging
-
-* Policy accountability mechanisms need strengthening
-
-## Recommendations
-* Accelerate renewable investment in high-gap countries
-
-* Increase accountability for missed targets
-
-* Replicate successful UK emissions strategies
-
-* Prioritize emissions-heavy sectors for reform
-
-## Project Structure
-
-G7_Climate_Project/
+```
+G7-Climate-Commitments-Analysis/
+│
 ├── data/
-├── tier1_sheets/
-│   └── screenshots/
-├── tier2_powerbi/
-│   ├── dashboard.pbix
-│   └── screenshots/
-├── tier3_python/
-│   ├── notebook.ipynb
-│   └── outputs/
-├── docs/
+│   ├── raw-data/
+│   └── processed-data/
+│
+├── dashboards/
+│   └── Power BI Files
+│
+├── python/
+│   └── Analysis Notebooks
+│
+├── reports/
+│   └── Executive Summary
+│
+├── images/
+│   └── Dashboard Screenshots
+│
+├── documentation/
+│
 └── README.md
-
-## How to Run the Project
-
-## Python
-
-Install dependencies:
-
- ```bash
-pip install -r requirements.txt
 ```
 
- Run the notebook:
+---
 
- google Colab notebook g7_climate_analysis.ipynb
+# Dashboard Preview
+<img width="989" height="590" alt="2024 Emissions vs 2030 Target by Country" src="https://github.com/user-attachments/assets/55dd54b0-eb30-4c05-926e-41123fef5d7e" />
 
-## Power BI
-Open G7_Climate_Dashboard.pbix
-Refresh data if needed
-Explore dashboards using filters and drill-through
 
-## Limitations
-2024 data includes estimates:
+Recommended screenshots:
 
-* Target baselines vary by country
+- Executive Climate Dashboard
+- Country Comparison Dashboard
+- Emissions Trend Dashboard
+- Renewable Energy Dashboard
+- Geographic Climate Performance Map
 
-* No GDP-adjusted emissions analysis
+---
 
-* No per-capita emissions comparison
+# About This Portfolio
 
-* No sector-by-sector emissions breakdown
+This project is part of my Business Intelligence portfolio, where I apply Power BI, Python, SQL, and Excel to transform complex datasets into actionable insights that support strategic decision-making across business, sustainability, education, and public policy.
 
-## Future Work
-Future expansions could include:
-
-* Adding China and India for comparison
-
-* Integrating GDP-adjusted emissions
-
-* Per-capita emissions analysis
-
-* Climate finance tracking
-
-* Sector-level emissions breakdown
-
-## Contact
-LinkedIn: www.linkedin.com/in/silvia-murugi
-
-Email:murugisilvia294@gmail.com
-
+If you'd like to discuss this project or connect professionally, feel free to reach out through my LinkedIn profile.
 
 
