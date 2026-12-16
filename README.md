@@ -138,48 +138,43 @@ Rather than relying on static reports, policymakers and sustainability stakehold
 # Repository Structure
 
 ```
-G7-Climate-Commitments-Analysis/
+Do-G7-Climate-Commitments-Match-Reality/
 │
-├── data/
-│   ├── raw-data/
-│   └── processed-data/
+├── tier1_sheets/
+│   ├── data_cleaning/          # Raw and cleaned emissions data (CSV)
+│   ├── summary_stats/          # Summary table and insights
+│   └── screenshots/            # Google Sheets charts
 │
-├── dashboards/
-│   └── Power BI Files
+├── tier2_powerbi/
+│   ├── G7_Climate_Dashboard.pbix  # Power BI file
+│   └── screenshots/            # Dashboard screenshots
 │
-├── python/
-│   └── Analysis Notebooks
+├── tier3_python/
+│   ├── notebooks/              # G7_Climate_Commitments.ipynb
+│   └── outputs/                # Chart outputs
 │
-├── reports/
-│   └── Executive Summary
-│
-├── images/
-│   └── Dashboard Screenshots
-│
-├── documentation/
-│
+├── docs/                       # Project report (PDF)
 └── README.md
 ```
+
+---
+
+# Data Source & Limitations
+
+- **Source:** _TODO before merging — name the source for the annual emissions figures and for each country's 2030 target (e.g. UNFCCC GHG inventories, EDGAR, Climate Action Tracker), with links._
+- **Check the targets:** some 2030 targets in the dataset don't match commonly cited official goals (for example, Germany's goal of a 65% cut from 1990 levels is roughly 440 Mt CO₂e, while the dataset uses 250 Mt). Recheck each target against the named source and note whether figures are CO₂ only or all greenhouse gases.
+- **Scope:** 7 countries, 2015–2024 annual totals, so trend and correlation results are descriptive.
 
 ---
 
 # Dashboard Preview
 <img width="989" height="590" alt="2024 Emissions vs 2030 Target by Country" src="https://github.com/user-attachments/assets/55dd54b0-eb30-4c05-926e-41123fef5d7e" />
 
-
-Recommended screenshots:
-
-- Executive Climate Dashboard
-- Country Comparison Dashboard
-- Emissions Trend Dashboard
-- Renewable Energy Dashboard
-- Geographic Climate Performance Map
-
 ---
 
 # About This Portfolio
 
-This project is part of my Business Intelligence portfolio, where I apply Power BI, Python, SQL, and Excel to transform complex datasets into actionable insights that support strategic decision-making across business, sustainability, education, and public policy.
+This project is part of my Business Intelligence portfolio, where I apply Power BI, Python and Excel to transform complex datasets into actionable insights that support strategic decision-making across business, sustainability, education, and public policy.
 
 If you'd like to discuss this project or connect professionally, feel free to reach out through my LinkedIn profile.
 
